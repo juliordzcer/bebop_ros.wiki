@@ -1,6 +1,3 @@
-
-# Instalacion-y-Configuracion.md
-
 ## Requisitos Previos
 
 - Ubuntu 24.04
